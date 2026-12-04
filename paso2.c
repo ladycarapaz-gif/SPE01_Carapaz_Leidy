@@ -9,3 +9,4 @@ pause(); // El proceso se duerme
 
 printf("2. Desperté. El pause() ha terminado.\n");
 return 0;
+}
